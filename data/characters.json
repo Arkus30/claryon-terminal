@@ -4,13 +4,13 @@
     "name": "Sebastian 'Sbeve' BEVAN",
     "faction": "Empire Arkeyan",
     "created": "REDACTED",
-    "achievements": []
+    "achievements": ["eclaireur-espace", "serviteur", "conquérant", "nitro"]
   },
   {
     "id": "char_002",
     "name": "test1",
     "faction": "Conseil Originel",
     "created": "REDACTED",
-    "achievements": ["first_blood", "diplomat"]
+    "achievements": []
   }
 ]
