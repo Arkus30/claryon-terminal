@@ -1,22 +1,13 @@
-/**
- * CLARYON Terminal - Camembert de domination
- * 
- * Compte automatiquement les planètes par faction
- * depuis l'onglet principal du Google Sheet.
- */
-
 const SHEET_ID = "1Hjw5IDq-okWSroqzbkvM49AIRl7Xx72AeonwqP71dr4";
-const GID = "0"; // Onglet principal "Etat de la Voie Lactée"
+const GID = "0";
 
-// Couleurs des factions (tu peux les changer)
 const FACTION_COLORS = {
-  "Empire Chimérique": "#c41e3a",
-  "Empire Arkeyan": "#1e90ff",
-  "Conseil Originel": "#00ff9f",
+  "Empire Chimérique": "#b865e4",
+  "Empire Arkeyan": "#a71422",
+  "Conseil Originel": "#518f00",
   "Neutre": "#888888"
 };
 
-// Ordre d'affichage souhaité
 const FACTION_ORDER = [
   "Empire Chimérique",
   "Empire Arkeyan",
@@ -45,7 +36,7 @@ async function loadAndRenderChart() {
       legendContainer.innerHTML = `
         <div class="text-dim" style="font-size: 0.85rem;">
           Impossible de charger les données du Sheet.<br>
-          Vérifie que le document est bien partagé en « Toute personne disposant du lien ».
+          Vérifiez que le document est bien partagé.
         </div>
       `;
     }
@@ -56,16 +47,13 @@ function countFactions(csvText) {
   const counts = {};
   FACTION_ORDER.forEach(f => counts[f] = 0);
 
-  // On parcourt chaque ligne
   const lines = csvText.split(/\r?\n/);
 
   for (const line of lines) {
-    // On cherche les noms de factions connus dans la ligne
     for (const faction of FACTION_ORDER) {
-      // On compte seulement si la faction apparaît clairement
       if (line.includes("," + faction + ",") || line.endsWith("," + faction) || line.includes("," + faction + "\r")) {
         counts[faction]++;
-        break; // une planète = une faction
+        break;
       }
     }
   }
@@ -89,7 +77,6 @@ function renderChart(canvas, legendContainer, counts) {
     }
   });
 
-  // Légende
   if (legendContainer) {
     legendContainer.innerHTML = labels.map((label, i) => {
       const percent = total ? Math.round((values[i] / total) * 100) : 0;
