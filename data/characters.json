@@ -1,0 +1,30 @@
+[
+  {
+    "id": "char_001",
+    "name": "Kaelen Veyra",
+    "faction": "Empire Chimérique",
+    "created": "12 Nov 2026",
+    "achievements": ["first_blood", "survivor", "veteran"]
+  },
+  {
+    "id": "char_002",
+    "name": "Lyra Solenne",
+    "faction": "Conseil Originel",
+    "created": "03 Déc 2026",
+    "achievements": ["first_blood", "diplomat"]
+  },
+  {
+    "id": "char_003",
+    "name": "Draven Korr",
+    "faction": "Empire Arkeyan",
+    "created": "28 Oct 2026",
+    "achievements": ["first_blood", "survivor", "explorer", "veteran"]
+  },
+  {
+    "id": "char_004",
+    "name": "Sera Nyx",
+    "faction": "Neutre",
+    "created": "15 Déc 2026",
+    "achievements": ["first_blood"]
+  }
+]

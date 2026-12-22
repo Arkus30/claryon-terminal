@@ -1,0 +1,32 @@
+[
+  {
+    "id": "first_blood",
+    "title": "Premier Sang",
+    "description": "A participé à sa première bataille."
+  },
+  {
+    "id": "survivor",
+    "title": "Survivant",
+    "description": "A survécu à une confrontation majeure."
+  },
+  {
+    "id": "diplomat",
+    "title": "Diplomate",
+    "description": "A conclu un accord entre factions."
+  },
+  {
+    "id": "explorer",
+    "title": "Explorateur",
+    "description": "A découvert une zone inconnue de la carte."
+  },
+  {
+    "id": "veteran",
+    "title": "Vétéran",
+    "description": "A participé à au moins 5 engagements."
+  },
+  {
+    "id": "legend",
+    "title": "Légende Vivante",
+    "description": "Accomplissement rare et prestigieux."
+  }
+]

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CLARYON // Terminal — Personnages</title>
+  <link rel="stylesheet" href="css/terminal.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="terminal-header">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">◈</div>
+      <span>CLARYON // TERMINAL</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Accueil</a>
+      <a href="carte.html">Carte</a>
+      <a href="personnages.html" class="active">Personnages</a>
+      <a href="lore.html">Lore</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Personnages & Accomplissements</h1>
+
+    <div class="panel mb-2">
+      <div class="panel-header">
+        <span>Filtres</span>
+      </div>
+      <div class="panel-body" style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: center;">
+        <input type="text" id="searchInput" placeholder="Rechercher un personnage..." 
+               style="background: var(--bg); border: 1px solid var(--border); color: var(--text); 
+                      padding: 0.45rem 0.8rem; border-radius: 4px; font-family: inherit; min-width: 220px;">
+        <select id="factionFilter" 
+                style="background: var(--bg); border: 1px solid var(--border); color: var(--text); 
+                       padding: 0.45rem 0.8rem; border-radius: 4px; font-family: inherit;">
+          <option value="">Toutes les factions</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="character-grid" id="characterGrid">
+      <!-- Rempli dynamiquement par JS -->
+      <div class="character-card">
+        <div class="character-name">Chargement...</div>
+        <div class="character-meta">Récupération des données</div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="terminal-footer">
+    CLARYON — Âge des Conflits &nbsp;•&nbsp; Terminal v0.1
+  </footer>
+
+  <script src="js/personnages.js"></script>
+</body>
+</html>

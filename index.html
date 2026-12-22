@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CLARYON // Terminal — Accueil</title>
+  <link rel="stylesheet" href="css/terminal.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="terminal-header">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">◈</div>
+      <span>CLARYON // TERMINAL</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="active">Accueil</a>
+      <a href="carte.html">Carte</a>
+      <a href="personnages.html">Personnages</a>
+      <a href="lore.html">Lore</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <h1 class="page-title">Quartier Général</h1>
+
+    <!-- ========== CAMEMBERT DE DOMINATION ========== -->
+    <section class="panel">
+      <div class="panel-header">
+        <span>Balance de domination galactique</span>
+        <span class="tag">Données fictives — à remplacer</span>
+      </div>
+      <div class="panel-body">
+        <div class="chart-section">
+          <div class="chart-container">
+            <canvas id="dominationChart"></canvas>
+          </div>
+          <div class="chart-legend" id="chartLegend">
+            <!-- Rempli dynamiquement par JS -->
+          </div>
+        </div>
+        <p class="text-dim" style="font-size: 0.8rem; margin-top: 0.5rem;">
+          Les données seront branchées sur le Google Sheet (onglet Diagramme).  
+          Voir le fichier <code>js/chart-domination.js</code> pour les instructions.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== ANNONCES + ORDRES + NEWS ========== -->
+    <div class="news-grid">
+
+      <!-- Annonces Staff -->
+      <section class="panel">
+        <div class="panel-header">
+          <span>Annonces Staff</span>
+          <span class="badge badge-staff">Prioritaire</span>
+        </div>
+        <div class="panel-body" id="annonces-staff">
+          <div class="news-item">
+            <div class="news-meta">
+              <span>22 Déc 2026</span>
+              <span class="faction">Staff</span>
+            </div>
+            <div class="news-title">Bienvenue sur le Terminal Claryon</div>
+            <div class="news-content">
+              Ceci est un exemple d’annonce staff. Remplacez le contenu dans <code>data/news.json</code>.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ordres de factions -->
+      <section class="panel">
+        <div class="panel-header">
+          <span>Ordres de factions</span>
+          <span class="badge badge-order">Opérationnel</span>
+        </div>
+        <div class="panel-body" id="ordres-factions">
+          <div class="news-item">
+            <div class="news-meta">
+              <span>21 Déc 2026</span>
+              <span class="faction">Empire Chimérique</span>
+            </div>
+            <div class="news-title">Renforcement du secteur Draco</div>
+            <div class="news-content">
+              Exemple d’ordre de faction. Les vrais ordres seront ajoutés dans le fichier de données.
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-meta">
+              <span>20 Déc 2026</span>
+              <span class="faction">Empire Arkeyan</span>
+            </div>
+            <div class="news-title">Mise en alerte du complexe usinier</div>
+            <div class="news-content">
+              Second exemple d’ordre.
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- News globales -->
+    <section class="panel mt-2">
+      <div class="panel-header">
+        <span>News globales</span>
+        <span class="badge badge-news">Flux</span>
+      </div>
+      <div class="panel-body" id="news-globales">
+        <div class="news-item">
+          <div class="news-meta">
+            <span>19 Déc 2026</span>
+            <span class="faction">Voie Lactée</span>
+          </div>
+          <div class="news-title">Mouvements de flottes détectés près de Saria</div>
+          <div class="news-content">
+            Exemple de news globale. Tout le contenu éditorial se trouve dans <code>data/news.json</code>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="terminal-footer">
+    CLARYON — Âge des Conflits &nbsp;•&nbsp; Terminal v0.1 &nbsp;•&nbsp;
+    <a href="https://sites.google.com/view/claryon-age-des-conflits" target="_blank">Google Site</a>
+  </footer>
+
+  <script src="js/chart-domination.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
