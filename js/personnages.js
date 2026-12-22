@@ -1,8 +1,3 @@
-/**
- * CLARYON Terminal - Page Personnages
- * Charge characters.json + achievements.json
- */
-
 let allCharacters = [];
 let allAchievements = [];
 
@@ -19,7 +14,6 @@ async function initPersonnages() {
     populateFactionFilter();
     renderCharacters(allCharacters);
 
-    // Events
     document.getElementById("searchInput").addEventListener("input", applyFilters);
     document.getElementById("factionFilter").addEventListener("change", applyFilters);
 
