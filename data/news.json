@@ -4,20 +4,20 @@
       "date": "22 Déc 2026",
       "faction": "Staff",
       "title": "Bienvenue sur le Terminal Claryon",
-      "content": "Le terminal est en ligne. Les données d'exemple seront progressivement remplacées par le contenu réel du RP."
+      "content": "Le terminal est en ligne."
     }
   ],
   "ordres": [
     {
       "date": "21 Déc 2026",
       "faction": "Empire Chimérique",
-      "title": "Renforcement du secteur Draco",
-      "content": "Exemple d'ordre de faction. Remplacez par les vrais ordres."
+      "title": "placeholder-title1",
+      "content": "Exemple d'ordre de faction."
     },
     {
       "date": "20 Déc 2026",
       "faction": "Empire Arkeyan",
-      "title": "Mise en alerte du complexe usinier",
+      "title": "placeholder-title2",
       "content": "Second exemple d'ordre de faction."
     }
   ],
@@ -25,8 +25,8 @@
     {
       "date": "19 Déc 2026",
       "faction": "Voie Lactée",
-      "title": "Mouvements de flottes détectés près de Saria",
-      "content": "Exemple de news globale. Tout le contenu éditorial se trouve dans ce fichier."
+      "title": "placeholder-title3",
+      "content": "Exemple de news globale."
     }
   ]
 }
