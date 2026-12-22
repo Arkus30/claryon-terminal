@@ -1,32 +1,232 @@
 [
   {
-    "id": "first_blood",
-    "title": "Premier Sang",
-    "description": "A participé à sa première bataille."
+    "id": "eclaireur-espace",
+    "title": "Éclaireur des Confins de l'espace",
+    "description": "Visiter 5 planètes différentes."
   },
   {
-    "id": "survivor",
-    "title": "Survivant",
-    "description": "A survécu à une confrontation majeure."
+    "id": "vanguard-espace",
+    "title": "Avant-garde des Confins de l'espace",
+    "description": "Visiter 10 planètes différentes."
   },
   {
-    "id": "diplomat",
-    "title": "Diplomate",
-    "description": "A conclu un accord entre factions."
+    "id": "pionnier-espace",
+    "title": "Pionnier des Confins de l'espace",
+    "description": "Visiter 15 planètes différentes."
   },
   {
-    "id": "explorer",
-    "title": "Explorateur",
-    "description": "A découvert une zone inconnue de la carte."
+    "id": "carto-espace",
+    "title": "Cartographe des Confins de l'espace",
+    "description": "Visiter 20 planètes différentes."
+  },
+  {
+    "id": "chercheur",
+    "title": "Chercheur des Temps Anciens",
+    "description": "Découvrir 1 vestige des premiers temps."
+  },
+  {
+    "id": "archéo",
+    "title": "Archéologue des Temps Anciens",
+    "description": "Découvrir 3 vestiges des premiers temps."
+  },
+  {
+    "id": "gardien",
+    "title": "Gardien des Temps Anciens",
+    "description": "Découvrir 5 vestiges des premiers temps."
+  },
+  {
+    "id": "eclaireur-univers",
+    "title": "Éclaireur de l'Univers",
+    "description": "Visiter 5 secteurs différentes."
+  },
+  {
+    "id": "vanguard-univers",
+    "title": "Avant-garde de l'Univers",
+    "description": "Visiter 10 secteurs différentes."
+  },
+  {
+    "id": "pionnier-univers",
+    "title": "Pionnier de l'Univers",
+    "description": "Visiter 15 secteurs différentes."
+  },
+  {
+    "id": "carto-univers",
+    "title": "Cartographe de l'Univers",
+    "description": "Visiter 20 secteurs différentes."
+  },
+  {
+    "id": "serviteur",
+    "title": "Serviteur de la Cause",
+    "description": "Prendre part à 1 campagne militaire galactique réussie."
+  },
+  {
+    "id": "devoue",
+    "title": "Dévoué à la Cause",
+    "description": "Prendre part à 3 campagnes militaires galactique réussie."
+  },
+  {
+    "id": "partisan",
+    "title": "Partisan de la Cause",
+    "description": "Prendre part à 5 campagnes militaires galactique réussie."
+  },
+  {
+    "id": "conquerant",
+    "title": "Conquérant Ambitieux",
+    "description": "Prendre part à 10 attaques militaires planétaires réussit."
+  },
+  {
+    "id": "envahisseur",
+    "title": "Envahisseur Stellaire",
+    "description": "Prendre part à 20 attaques militaires planétaires réussit."
+  },
+  {
+    "id": "expansionniste",
+    "title": "Expansionniste Affirmé",
+    "description": "Prendre part à 30 attaques militaires planétaires réussit."
+  },
+  {
+    "id": "cadet",
+    "title": "Cadet Galactique",
+    "description": "Réussir 10 opérations standards."
+  },
+  {
+    "id": "soldat",
+    "title": "Soldat Galactique",
+    "description": "Réussir 20 opérations standards."
   },
   {
     "id": "veteran",
-    "title": "Vétéran",
-    "description": "A participé à au moins 5 engagements."
+    "title": "Vétéran Galactique",
+    "description": "Réussir 30 opérations standards."
   },
   {
-    "id": "legend",
-    "title": "Légende Vivante",
-    "description": "Accomplissement rare et prestigieux."
+    "id": "defenseur",
+    "title": "Défenseur Reconnu",
+    "description": "Réussir 10 opérations de défense."
+  },
+  {
+    "id": "sentinelle",
+    "title": "Sentinelle Galactique",
+    "description": "Réussir 20 opérations de défense."
+  },
+  {
+    "id": "egide",
+    "title": "Égide Incontestée",
+    "description": "Réussir 30 opérations de défense."
+  },
+  {
+    "id": "agent",
+    "title": "Agent Fantôme",
+    "description": "Réussir 10 opérations spéciales."
+  },
+  {
+    "id": "operateur",
+    "title": "Opérateur d'Élite",
+    "description": "Réussir 20 opérations spéciales."
+  },
+  {
+    "id": "ombre",
+    "title": "Véritable Ombre",
+    "description": "Réussir 30 opérations spéciales."
+  },
+  {
+    "id": "contreattaque",
+    "title": "Contre-Attaquant",
+    "description": "Réussir 5 opérations de contre-attaque."
+  },
+  {
+    "id": "frappeur",
+    "title": "Frappeur Rapide",
+    "description": "Réussir 10 opérations de contre-attaque."
+  },
+  {
+    "id": "contreoffensive",
+    "title": "Maître des Contre-Offensives",
+    "description": "Réussir 15 opérations de contre-attaque."
+  },
+  {
+    "id": "chasseur",
+    "title": "Chasseur de Chef Ennemi",
+    "description": "Éliminer 1 ennemi Terminus durant une opération spéciale."
+  },
+  {
+    "id": "fleau",
+    "title": "Fléau de Chefs Ennemis",
+    "description": "Éliminer 3 ennemi Terminus durant une opération spéciale."
+  },
+  {
+    "id": "exterminateur",
+    "title": "Exterminateur de Chefs Ennemis",
+    "description": "Éliminer 5 ennemi Terminus durant une opération spéciale."
+  },
+  {
+    "id": "nouveaumonde",
+    "title": "Explorateur du nouveau monde",
+    "description": "Visiter la capitale du Conseil Originel; Saria."
+  },
+  {
+    "id": "utopie",
+    "title": "Visiteur de l'utopie",
+    "description": "Visiter la capitale de l'Empire Arkeyan; Terra."
+  },
+  {
+    "id": "ancienmonde",
+    "title": "Témoin de l'ancien monde",
+    "description": "Visiter la capitale de l'Empire Chimérique; Claryon."
+  },
+  {
+    "id": "legat",
+    "title": "Légat Interfactionnel",
+    "description": "Visiter les 3 capitales de faction."
+  },
+  {
+    "id": "draftbot",
+    "title": "Rôliste Exceptionnel",
+    "description": "Atteindre le niveau 100 d'exp avec Draftbot sur le serveur."
+  },
+  {
+    "id": "nitro",
+    "title": "Contributeur Communautaire",
+    "description": "Booster le serveur discord."
+  },
+  {
+    "id": "distinction-arkus",
+    "title": "Mérite Honorable Arkeyan",
+    "description": "Décerné par l'Empereur Arkus."
+  },
+  {
+    "id": "distinction-hultia",
+    "title": "Cocarde Honorifique de l'Impératrice",
+    "description": "Décerné par l'Empereur Anonyme."
+  },
+  {
+    "id": "distinction-ryuko",
+    "title": "haute-distinction-ryuko-nom",
+    "description": "Décerné par le Grand Ryuko."
+  },
+  {
+    "id": "distinction-quetzal",
+    "title": "haute-distinction-quetzal-nom",
+    "description": "Décerné par le Grand Quetzalcoatl."
+  },
+  {
+    "id": "distinction-flamme",
+    "title": "haute-distinction-flammy-nom",
+    "description": "Décerné par la Flamme."
+  },
+  {
+    "id": "distinction-conseil",
+    "title": "haute-distinction-conseil-nom",
+    "description": "Décerné par le Conseil Originel."
+  },
+  {
+    "id": "traitrise",
+    "title": "Traîtrise Titanesque",
+    "description": "/// Condition Secrète ///"
+  },
+  {
+    "id": "detenteur",
+    "title": "Détenteur de Noirs Secrets",
+    "description": "/// Condition Secrète ///"
   }
 ]
